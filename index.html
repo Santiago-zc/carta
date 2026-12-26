@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='%23ff6b7d'><ellipse cx='50' cy='66' rx='24' ry='19'/><circle cx='20' cy='44' r='10'/><circle cx='39' cy='26' r='11'/><circle cx='61' cy='26' r='11'/><circle cx='80' cy='44' r='10'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=Grenze+Gotisch:wght@700&display=swap">
 <style>
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;overscroll-behavior:none}
 body{margin:0;background:#000;color:#ece9f6;overflow:hidden;overscroll-behavior:none;font:1.125rem/1.6 "Courier Prime",Courier,monospace}
@@ -22,13 +22,18 @@ button:focus-visible{outline:2px solid #a9b6ff;outline-offset:4px;border-radius:
 [hidden]{display:none!important}
 #seal{position:absolute;left:50%;top:50%;width:9rem;height:9rem;margin:-4.5rem;border-radius:50%;padding:0}
 #seal:focus-visible{border-radius:50%}
-#letter{position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);width:min(80vw,31rem);max-height:62dvh;overflow-y:auto;overscroll-behavior:contain;white-space:pre-wrap;text-wrap:pretty;transition:opacity .25s ease-out}
+#letter{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;white-space:pre-wrap;text-wrap:pretty;transition:opacity .25s ease-out}
 #letter span{opacity:0;transition:opacity .35s ease-out}
 #letter span.on{opacity:1}
-#final{position:absolute;left:0;right:0;bottom:calc(9.5dvh + env(safe-area-inset-bottom,0px));margin:0;text-align:center;font-size:clamp(1.5rem,6vw,2.1rem);line-height:1.25;font-style:italic;opacity:0;transition:opacity 2.4s ease-out;pointer-events:none;padding:0 1.5rem}
+#final{position:absolute;left:0;right:0;bottom:calc(2dvh + 6.4rem + env(safe-area-inset-bottom,0px));text-shadow:0 0 14px #000,0 0 5px #000;margin:0;text-align:center;font-size:clamp(1.5rem,6vw,2.1rem);line-height:1.25;font-style:italic;opacity:0;transition:opacity 2.4s ease-out;pointer-events:none;padding:0 1.5rem}
 #final.on{opacity:1}
-#go{position:absolute;left:50%;bottom:calc(2dvh + env(safe-area-inset-bottom,0px));transform:translateX(-50%);color:#b9b4d2;white-space:nowrap;animation:in .9s ease-out}
-#music{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;top:calc(.4rem + env(safe-area-inset-top,0px));color:#8f8aa8;font-size:1rem}
+#go{position:absolute;left:50%;bottom:calc(2dvh + .7rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);white-space:nowrap;padding:.5rem 2rem .6rem;font:700 clamp(1.45rem,4.2dvh,1.9rem)/1.15 "Grenze Gotisch",Georgia,serif;letter-spacing:.02em;color:#ffeabb;text-shadow:0 0 12px #ff9d5c;background:radial-gradient(#5a1022,#1c040b);border:2px solid #e2bd74;box-shadow:inset 0 0 0 4px #1c040b,inset 0 0 0 5px #a77a3c,0 0 26px #ff7a5a80;animation:in .9s ease-out,late 2.6s ease-in-out .9s infinite}
+#go::before{content:"";position:absolute;inset:-.85rem;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg transform='translate(0 0) scale(1 1)' fill='%23f0cf8a' stroke='%23120509' stroke-width='.8'%3E%3Cpath d='M7 7Q9 24 3 38Q18 30 14 14Q30 18 38 3Q24 9 7 7Z'/%3E%3Cpath d='M20 20L31 24L25 25L24 31Z'/%3E%3Cpath d='M8 1L10 6L15 8L10 10L8 15L6 10L1 8L6 6Z'/%3E%3C/g%3E%3C/svg%3E") 0 0/2.1rem 2.1rem no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg transform='translate(40 0) scale(-1 1)' fill='%23f0cf8a' stroke='%23120509' stroke-width='.8'%3E%3Cpath d='M7 7Q9 24 3 38Q18 30 14 14Q30 18 38 3Q24 9 7 7Z'/%3E%3Cpath d='M20 20L31 24L25 25L24 31Z'/%3E%3Cpath d='M8 1L10 6L15 8L10 10L8 15L6 10L1 8L6 6Z'/%3E%3C/g%3E%3C/svg%3E") 100% 0/2.1rem 2.1rem no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg transform='translate(0 40) scale(1 -1)' fill='%23f0cf8a' stroke='%23120509' stroke-width='.8'%3E%3Cpath d='M7 7Q9 24 3 38Q18 30 14 14Q30 18 38 3Q24 9 7 7Z'/%3E%3Cpath d='M20 20L31 24L25 25L24 31Z'/%3E%3Cpath d='M8 1L10 6L15 8L10 10L8 15L6 10L1 8L6 6Z'/%3E%3C/g%3E%3C/svg%3E") 0 100%/2.1rem 2.1rem no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg transform='translate(40 40) scale(-1 -1)' fill='%23f0cf8a' stroke='%23120509' stroke-width='.8'%3E%3Cpath d='M7 7Q9 24 3 38Q18 30 14 14Q30 18 38 3Q24 9 7 7Z'/%3E%3Cpath d='M20 20L31 24L25 25L24 31Z'/%3E%3Cpath d='M8 1L10 6L15 8L10 10L8 15L6 10L1 8L6 6Z'/%3E%3C/g%3E%3C/svg%3E") 100% 100%/2.1rem 2.1rem no-repeat}
+#go i{position:absolute;pointer-events:none;font:700 1.1rem/1 "Courier Prime",monospace;color:#fff3cf;text-shadow:0 0 8px #ffc46b;opacity:0;animation:brilla 2.4s ease-in-out infinite}
+@keyframes late{50%{box-shadow:inset 0 0 0 4px #1c040b,inset 0 0 0 5px #e2bd74,0 0 40px #ff9a6ac0}}
+@keyframes brilla{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){#go{animation:none}#go i{animation:none;opacity:.8}}
+#music{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;top:calc(.6rem + env(safe-area-inset-top,0px));color:#e6cf9c;font-size:1rem;font-weight:700;padding:.5rem 1rem;border:1px solid #a77a3c;background:#1c040bcc}
 #music[aria-pressed=true]{color:#ff9aa8}
 .esq{position:absolute;width:min(27vw,20dvh,10.5rem);aspect-ratio:1;pointer-events:none;background:center/100% 100% no-repeat;opacity:.8;animation:in 3s ease-out}
 .esq:nth-of-type(1){left:0;top:0}.esq:nth-of-type(2){right:0;top:0;transform:scaleX(-1)}.esq:nth-of-type(3){left:0;bottom:0;transform:scaleY(-1)}.esq:nth-of-type(4){right:0;bottom:0;transform:scale(-1)}
@@ -64,10 +69,10 @@ button:focus-visible{outline:2px solid #a9b6ff;outline-offset:4px;border-radius:
 /* ============ LO QUE PUEDES CAMBIAR ============ */
 // Cada texto entre comillas es una página de la carta. \n es salto de línea. Después de la última sale la página del corazón.
 const CARTA = [
-  "Hola.\n\nEsto de escribir cartas no se me da mucho, así que perdón si me sale medio raro.\n\nPero no quería irme así nomás, sin decirte nada.",
-  "Gracias por conocerte.\n\nPor las risas, por hablar de cualquier cosa, y hasta por los ratos en que no hacíamos nada.\n\nCapaz para ti fueron días normales. Para mí no.",
-  "Me voy a acordar de cuando te hacía cosquillas en las costillas y te decía cui.\n\nEra una tontería, ya sé. Pero era nuestra, y así nos despedíamos.\n\nEso es lo que más voy a extrañar.",
-  "Ya me voy.\n\nCuídate mucho, come bien y ríete harto.\n\nY si un día sientes algo en las costillas y no hay nadie, fui yo.\n\nCui.",
+  "Hola.\n\nEsto de escribir cartas no se me da mucho, así que perdón si me sale medio raro.\n\nPero no quería irme sin dejarte algo.",
+  "Gracias por conocerte.\n\nPor las risas, por hablar pavadas, y hasta por los ratos en que no hacíamos nada.\n\nVoy a mantener siempre en mi mente estos momentos contigo. Gracias por acompañarme.",
+  "Me voy a acordar de cuando te hacía cosquillas en las costillas y te decía cui.\n\nEra una tontería, ya sé. Pero era nuestra, y así nos despedíamos.\n\nTe voy a extrañar, cui.",
+  "Ya me voy.\n\nCuídate, come bien y ríete mucho. Ten un buen esposo y unos hijos sanos.\n\nY si un día sientes algo en las cosquillas, fui yo.\n\nCui.",
 ];
 const FINAL = "Chao. Cui, cui.";             // última línea, cuando todos se han ido
 const CANCION = "";                         // archivo de audio propio, p. ej. "cancion.mp3". Vacío = melodía original de la página
@@ -341,6 +346,21 @@ void main(){
   c+=vec3(1.,.88,.74)*uL.y*exp(-r*1.5);
   if(max(c.r,c.b)<.03)discard;
   o=vec4(min(c,1.),0);
+}`;
+
+// tierra arada, desde la hierba hasta el borde de abajo
+const SUELO_FS=HEAD+`
+uniform float uT; out vec4 o;
+float ruido(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
+void main(){
+  vec2 nd=(gl_FragCoord.xy/uGrid.xy)/uGrid.zw*2.-1.; vec3 rd=vec3(nd.x*uCam.z/FOC,nd.y/FOC,-1.); if(rd.y>-.001)discard;
+  float t=-(uCam.x+.012)/rd.y,z=uCam.y-t; vec2 p=vec2(rd.x*t,z); if(t<N||z<-1.9)discard;
+  if(length(p)*.8+hash(floor(p*30.)+40.)*.8>(uT-1.2)*1.1)discard;
+  float n=ruido(p*2.3+20.),m=ruido(p*9.+50.),surco=.5+.5*sin(p.y*15.+p.x*1.2+n*5.);
+  vec3 c=mix(vec3(.15,.08,.05),vec3(.50,.29,.16),surco*surco*.75+m*.25)*(.62+.55*n);
+  c=mix(c,vec3(.13,.30,.15)*(.6+.8*m),smoothstep(1.5,.2,z+n*.9)*.75);      // se funde con el pasto
+  c=mix(c,vec3(.62,.50,.40),step(.965,hash(floor(p*vec2(17.,11.))+70.))*.7); // piedritas
+  o=vec4(c*smoothstep(-1.9,-.9,z),.4); gl_FragDepth=.5+.5*((F+N)*t-2.*F*N)/((F-N)*t);
 }`;
 
 const COMP_FS=HEAD+`
@@ -625,12 +645,19 @@ const E={weave:0,burst:0,flap:0,exit:0,rise:0,near:0,gone:0,charge:0,turn:0,fron
 let envY=1.2,cam={y:1.2,h:2.4}, view={}, cellW=0, tex, depth, fbo, gridW, gridH, dprCap=2.5, slow=0;
 const goto=s=>{st=s;ts=0};
 const say=t=>$("say").textContent=t;
-function button(t){$("go").hidden=!t;if(t)$("go").textContent=t;}
+function button(t){$("go").hidden=!t;if(!t)return;$("go").textContent=t;
+  [[-9,30],[104,18],[12,-52],[84,-58],[50,-46],[-4,96],[101,92]].forEach(([x,y],i)=>{const e=document.createElement("i");e.ariaHidden="true";e.textContent="✦+*"[i%3];e.style.cssText=`left:${x}%;top:${y}%;animation-delay:${-i*.9}s`;$("go").append(e)});}
+// el texto se ajusta al papel, que se dibuja según el alto de la ventana
+function fit(){
+  const b=$("letter"),H=cv.clientHeight,r=restCam(),W=min(r.h*view.a*.92,1.35)/r.h*H,h=.74*H; // ancho y alto del papel en pantalla
+  b.style.maxHeight=h*.90+"px";let f=clamp(H*.027,17,25);
+  do{b.style.fontSize=f+"px";b.style.width=min(W*.84,f*28)+"px"}while(b.scrollHeight>b.clientHeight&&(f-=.5)>=12);
+}
 
 function showPage(){
   const box=$("letter");box.textContent="";box.style.opacity=1;box.style.pointerEvents="";box.scrollTop=0;typed=0;button("");
   chars=[...CARTA[page]].map(ch=>{const s=document.createElement("span");s.textContent=ch;box.append(s);return s});
-  say(CARTA[page]);
+  fit();say(CARTA[page]);
 }
 const suelo=()=>[(random()-.5)*.35,0,(random()-.5)*.3];
 const enCora=()=>{const [x,y]=heart(random()*2*PI),r=sqrt(random())*cora.S;return[x*r,cora.y+y*r,cora.z]};
@@ -740,35 +767,43 @@ function update(dt){
 }
 
 /* ---------- música ---------- */
-let song=null; // {play,pause}
-async function melodia(){ // vals original de cajita de música: 16 compases que se repiten
-  const ctx=new (window.AudioContext||webkitAudioContext)(),q=60/84,sr=22050,L=round(q*48*sr),mezcla=[new Float32Array(L),new Float32Array(L)],hz=n=>440*2**((n-69)/12);
+function calcula(){const {sin,cos,PI,min,max,sqrt,round,abs,exp,random}=Math,sr=22050; // vals original de cajita de música: 16 compases que se repiten
+  const q=60/84,L=round(q*48*sr),mezcla=[new Float32Array(L),new Float32Array(L)],hz=n=>440*2**((n-69)/12);
   const nota=(b,n,d,g,pan=0,arm=[[1,1],[2,.22],[4.02,.10]])=>{const i0=round((b*q+random()*.012)*sr),A=.006*sr; // cada nota es una suma de senos que se apaga
     for(const [m,k] of arm){const N=round(d/sqrt(m)*sr),c=2*cos(2*PI*hz(n)*m/sr),baja=exp(-7/N);let y1=-sin(2*PI*hz(n)*m/sr),y2=0,e=g*k;
       y2=y1;y1=0;for(let i=0;i<N;i++){const y=c*y1-y2;y2=y1;y1=y;e*=baja;const v=y*e*min(1,i/A),p=(i0+i)%L;mezcla[0][p]+=v*(1-pan)*.7;mezcla[1][p]+=v*(1+pan)*.7;}}};
-  ctx.resume();const respira=()=>new Promise(f=>setTimeout(f)); // cede el paso a la animación entre trozo y trozo
   const bajo=[[1,1],[2,.3]],AC=[[38,57,61,66],[35,54,57,62],[43,59,62,66],[45,57,61,64],[42,57,61,64],[43,59,62,69],[40,55,59,62],[45,55,61,64]];
-  for(let c=0;c<16;c++){await respira();const [b,...a]=AC[c%8],t=c*3;nota(t,b,2.6,.20,0,bajo);nota(t+1,a[0],1.5,.05,-.35);nota(t+1,a[2],1.5,.05,.35);nota(t+2,a[1],1.5,.045,-.2);nota(t+2,a[2],1.5,.04,.2);}
+  for(let c=0;c<16;c++){const [b,...a]=AC[c%8],t=c*3;nota(t,b,2.6,.20,0,bajo);nota(t+1,a[0],1.5,.05,-.35);nota(t+1,a[2],1.5,.05,.35);nota(t+2,a[1],1.5,.045,-.2);nota(t+2,a[2],1.5,.04,.2);}
   // [tiempo dentro de la frase, nota]
   const F=[[0,78],[2,76],[3,74],[4.5,71],[5,74],[6,69],[8,71],[9,73],[10,76],[12,81],[14,78],[15,79],[16,78],[17,74],[18,76],[20,71],[21,73],[22.5,74],
            [24,83],[26,81],[27,78],[28,76],[29,78],[30,74],[32,69],[33,76],[36,85],[37.5,83],[38,81],[39,79],[41,78],[42,76],[44,79],[45,73],[46.5,71]];
-  for(const [b,n] of F){nota(b,n,2.4,.13,.1*sin(b));await respira()}
+  for(const [b,n] of F){nota(b,n,2.4,.13,.1*sin(b))}
   // eco suave: retardos que se realimentan y dan la vuelta con el bucle, así no hay corte
-  const out=ctx.createBuffer(2,L,sr);let pico=0;
-  for(const [c,m] of mezcla.entries()){const o=out.getChannelData(c);o.set(m);
-    for(const t of c?[.0313,.0427,.0531,.0671]:[.0297,.0411,.0559,.0653]){await respira();const D=round(t*sr),g=.001**(t/1.8),l=new Float32Array(D);let lp=0;
+  const out=[new Float32Array(L),new Float32Array(L)];let pico=0;
+  for(const [c,m] of mezcla.entries()){const o=out[c];o.set(m);
+    for(const t of c?[.0313,.0427,.0531,.0671]:[.0297,.0411,.0559,.0653]){const D=round(t*sr),g=.001**(t/1.8),l=new Float32Array(D);let lp=0;
       for(let k=-2*sr;k<L;k++){const p=(k+L)%L,h=(k+2*sr)%D,v=l[h];lp+=(v-lp)*.45;l[h]=m[p]+lp*g;if(k>=0)o[k]+=v*.10}}
     for(const v of o)pico=max(pico,abs(v))}
-  for(let c=0;c<2;c++){const o=out.getChannelData(c);for(let k=0;k<L;k++)o[k]*=.6/pico}
-  const s=ctx.createBufferSource(),v=ctx.createGain();s.buffer=out;s.loop=true;v.gain.setValueAtTime(0,ctx.currentTime);v.gain.linearRampToValueAtTime(.9,ctx.currentTime+2);s.connect(v).connect(ctx.destination);s.start();
-  return {play:()=>ctx.resume(),pause:()=>ctx.suspend()};
+  for(let c=0;c<2;c++){const o=out[c];for(let k=0;k<L;k++)o[k]*=.6/pico}
+  return out;
 }
-$("music").onclick=async()=>{const b=$("music"),on=b.getAttribute("aria-pressed")!=="true";
-  const mark=v=>{b.setAttribute("aria-pressed",v);b.textContent=v?"♪ Pausar":"♪ Música"};mark(on);
-  try{if(!song){if(CANCION){song=new Audio(CANCION);song.loop=true}else song=await melodia()}
-    await(b.getAttribute("aria-pressed")==="true"?song.play():song.pause())}
-  catch(e){console.error(e);song=null;mark(false);b.textContent="No se pudo reproducir"}};
-document.addEventListener("visibilitychange",()=>{if(song&&$("music").getAttribute("aria-pressed")==="true")document.hidden?song.pause():song.play()});
+let song,quiere=true; // song: {play,pause}
+async function prepara(){
+  const mark=on=>{$("music").setAttribute("aria-pressed",on);$("music").textContent=on?"♪ Pausar":"♪ Música"};
+  if(CANCION){const a=new Audio(CANCION);a.loop=true;a.onplay=()=>mark(true);a.onpause=()=>mark(false);return a}
+  const ctx=new (window.AudioContext||webkitAudioContext)(),v=ctx.createGain(),s=ctx.createBufferSource();
+  ctx.onstatechange=()=>mark(ctx.state==="running");
+  const w=new Worker(URL.createObjectURL(new Blob([`${calcula};const o=calcula();postMessage(o,o.map(c=>c.buffer))`]))); // en otro hilo: la animación no se frena
+  const o=await new Promise((si,no)=>{w.onmessage=e=>si(e.data);w.onerror=no});w.terminate();
+  const b=ctx.createBuffer(2,o[0].length,22050);o.forEach((c,i)=>b.copyToChannel(c,i));s.buffer=b;s.loop=true;
+  v.gain.setValueAtTime(0,ctx.currentTime);v.gain.linearRampToValueAtTime(.9,ctx.currentTime+1.5);s.connect(v).connect(ctx.destination);s.start();
+  return {play:()=>ctx.resume(),pause:()=>ctx.suspend(),ctx};
+}
+const suena=()=>{if(quiere&&!document.hidden)song?.play()?.catch?.(()=>{})}; // si el navegador lo bloquea, suena con el primer toque
+prepara().then(x=>{song=x;suena()}).catch(e=>{console.error(e);$("music").hidden=true});
+for(const e of["pointerdown","pointerup","touchend","keydown"])addEventListener(e,ev=>{if(!$("music").contains(ev.target))suena()},true);
+$("music").onclick=()=>{quiere=$("music").getAttribute("aria-pressed")!=="true";quiere?suena():song?.pause()};
+document.addEventListener("visibilitychange",()=>document.hidden?song?.pause():suena());
 
 /* ---------- dibujo ---------- */
 let P={},env,bou,pra,dVao,dBuf,atlas,nSimple,nDense,nSym;
@@ -782,7 +817,7 @@ function makeAtlas(){
   gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
 }
 function setup(){
-  makeAtlas();P={env:prog(ENV_VS,POINT_FS),bou:prog(BOU_VS,POINT_FS),dust:prog(DUST_VS,POINT_FS),cat:prog(QUAD,CAT_FS),cuy:prog(QUAD,CUY_FS),pollo:prog(QUAD,POLLO_FS),cora:prog(QUAD,CORA_FS),luz:prog(QUAD,LUZ_FS),comp:prog(QUAD,COMP_FS)};
+  makeAtlas();P={env:prog(ENV_VS,POINT_FS),bou:prog(BOU_VS,POINT_FS),dust:prog(DUST_VS,POINT_FS),cat:prog(QUAD,CAT_FS),cuy:prog(QUAD,CUY_FS),pollo:prog(QUAD,POLLO_FS),cora:prog(QUAD,CORA_FS),suelo:prog(QUAD,SUELO_FS),luz:prog(QUAD,LUZ_FS),comp:prog(QUAD,COMP_FS)};
   env=envelope();bou=bouquet();pra=meadow();
   dVao=gl.createVertexArray();gl.bindVertexArray(dVao);dBuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,dBuf);gl.bufferData(gl.ARRAY_BUFFER,dArr.byteLength,gl.DYNAMIC_DRAW);
   gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,4,gl.FLOAT,false,28,0);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,28,16);
@@ -790,7 +825,7 @@ function setup(){
 }
 function resize(){
   const d=min(devicePixelRatio||1,dprCap),w=round(cv.clientWidth*d),h=round(cv.clientHeight*d);
-  if(w!==view.w||h!==view.h||d!==view.d){cv.width=w;cv.height=h;view={w,h,d,a:w/h};cellW=0;}
+  if(w!==view.w||h!==view.h||d!==view.d){cv.width=w;cv.height=h;view={w,h,d,a:w/h};cellW=0;fit();}
 }
 // los caracteres empiezan grandes y se afinan mientras crecen las flores
 function cellSize(){const css=T<=0?(cora.show?2.6:3.8):[[1.2,11],[2.4,9],[3.6,7],[4.8,5.6],[6,4.6]].find(([t])=>T<t)?.[1]??3.1;return max(round(css*view.d),T>0?5:6);}
@@ -815,7 +850,8 @@ function draw(){
     gl.uniform4f(u.uC,tilt[0],tilt[1],min(cam.h*view.a*.92,1.35)/.86,cam.h*.74/.54);gl.uniform4f(u.uD,EW,EH,0,0);gl.uniform4f(u.uE,E.charge,E.turn,envY,E.front);
     gl.bindVertexArray(env.vao);gl.drawArrays(gl.POINTS,0,env.n);}
   if(T>0){u=use(P.bou);gl.uniform4f(u.uT,T,spin,0,0);gl.bindVertexArray(bou.vao);gl.drawArrays(gl.POINTS,0,bou.n);
-    gl.uniform4f(u.uT,T,0,...(view.a<1?[-.86,3.12]:[-2.35,2.42]));gl.bindVertexArray(pra.vao);gl.drawArrays(gl.POINTS,0,pra.n);}
+    gl.uniform4f(u.uT,T,0,...(view.a<1?[-.86,3.12]:[-2.35,2.42]));gl.bindVertexArray(pra.vao);gl.drawArrays(gl.POINTS,0,pra.n);
+    u=use(P.suelo);gl.uniform1f(u.uT,T);gl.drawArrays(gl.TRIANGLES,0,3);}
   if(cat.show){const c=pose();headPos=c.head;u=use(P.cat);gl.uniform4fv(u.uS,c.seg);gl.uniform4f(u.uH,...c.head,cat.S);gl.uniformMatrix3fv(u.uHM,false,c.M);
     gl.uniform4f(u.uBall,cat.x,.52+cat.hop,cat.z,1.1);gl.uniform1f(u.uBlink,cat.open);gl.uniform1f(u.uShow,1);
     gl.uniform3fv(u.uFur,GATO.pelo);gl.uniform3fv(u.uRim,GATO.contorno);gl.uniform3fv(u.uEye,GATO.ojos);gl.drawArrays(gl.TRIANGLES,0,3);}
